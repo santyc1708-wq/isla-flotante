@@ -1,0 +1,3 @@
+ISLA FLOTANTE - versión sin carpetas (para subir desde el celular)
+Sube TODOS estos archivos juntos al mismo lugar (index.html y los mp3).
+Para agregar una canción: sube el mp3 y añade una línea en "const RL=[" dentro de index.html.
